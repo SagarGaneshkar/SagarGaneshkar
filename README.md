@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Sagar Ganeshkar
+- 👋 Hi, I’m Sagar Ganeshkar
 
 
 <!---
